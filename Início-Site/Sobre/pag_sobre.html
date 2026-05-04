@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+
+<body>
+    <h1 id="id_h1" class="classe_h1">Mundo Mágico do JavaScript</h1>
+    <p id="corvinal" class="classe_p"></p>
+    <p id="grafinoria" class="classe_p">Grifinória</p>
+    <p id="lufalufa" class="classe_p">Lufa-Lufa</p>
+    <p id="Kark" class="classe_p">Kark</p>
+    <button type="button" id="bdefinir" onclick="recuperarPs()">Recuperar</button>
+    <button type="button" id="bdefinirCor" onclick="definirCores()">Definir Cor</button>
+
+    <script>
+        function recuperarPs() {
+            let paragrafos = document.getElementsByTagName("p");
+            let i;
+            for (i = 0; i < paragrafos.length; i++) {
+                alert(paragrafos[i].innerHTML);
+            }
+        }
+
+        function definirCores() {
+            let mudarCor = document.getElementsByTagName("p");
+            let cores = ["red", "black", "red", "black"];
+            let i;
+            for (i=0; i<mudarCor.length; i++) {
+                mudarCor[i].style.backgroundColor = cores[i];
+            }
+        }
+
+        for (let i = 0; i < 5; i++) {
+            console.log(i);
+        }
+
+    </script>
+</body>
+
+</html>

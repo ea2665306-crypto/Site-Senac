@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senac</title>
+    <link rel="stylesheet" href="stylePainel.css">
+</head>
+<body>
+
+    <header>
+ <a class="logo" href="#"><h1> Situação do Aluno </h1></a>
+
+    </header>
+
+<center>
+    <img src="image/senac.png" width="200">
+</center><br><br>
+
+
+<p>Por aqui você poderá conferir a sua situação atual logo abaixo:</p><br>
+
+<input id="nome" placeholder="Escreva o Seu Nome"><br><br>
+<input id="curso" placeholder="Qual o seu curso"><br><br>
+<input id="n1" placeholder="Digite a Nota 1"><br><br>
+<input id="n2" placeholder="Digite a Nota 2"><br><br>
+<input id="n3" placeholder="Digite a nota 3"><br>
+
+<button onclick="calcularMedia()">Ver Média</button><br><br><br>
+
+<table border="1">
+
+<thead class="thead1">
+    <tr>
+        <th>Aluno</th>
+        <th>Situação</th>
+        <th>Curso</th>
+    </tr>
+</thead>
+
+    <tr class="tr1">
+        <td id="Aluno"></td>
+        <td id="Media"></td>
+        <td id="nomeCurso"></td>
+    <tr>
+
+
+
+
+
+
+<script src="cerPainel.js"></script>
+</table>
+</body>
+</html>
